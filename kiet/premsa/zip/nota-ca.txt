@@ -1,0 +1,9 @@
+Kiet, quatre puzzles lògics nous cada dia, ja és a Google Play
+
+Cotton77 Games publica Kiet, una app gratuïta per a Android que reuneix quatre puzzles lògics clàssics: nonograma, sudoku (clàssic i killer), binari i hashi. Cada dia proposa quatre reptes nous, iguals per a tothom, i una classificació per comparar el temps amb el dels altres jugadors, amb un àlies anònim.
+
+Cada puzzle té una sola solució i es resol només amb lògica, sense haver d'endevinar. Les pistes no donen la resposta: expliquen quina regla cal aplicar i on. Una partida guiada ensenya a jugar a cada puzzle, i deu trucs d'expert mostren el raonament dibuixat al tauler. Hi ha quatre nivells, de Fàcil a Expert, definits per les tècniques que calen.
+
+Kiet està disponible en català, castellà, anglès, francès, alemany i portuguès. És gratuïta i sense bàners: cada tres partides surt un anunci curt, mai mentre es juga, i una sola compra els treu tots. També s'hi pot jugar des del navegador, a cotton77games.com/kiet.
+
+Per a entrevistes, codis o més material, escriviu a cotton77.games@gmail.com.
